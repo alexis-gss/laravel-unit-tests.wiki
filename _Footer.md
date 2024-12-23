@@ -1,0 +1,1 @@
+[Laravel Unit Tests](https://packagist.org/packages/alexis-gss/laravel-unit-tests/) was written by [Alexis Gousseau](https://github.com/alexis-gss), copyright (c) 2024 and beyond Alexis Gousseau.
